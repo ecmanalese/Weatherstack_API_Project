@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: dev
+    database: db
+    tables:
+      - name: weather_data
+        columns: 
+          - name: id
+          - name: country
+          - name: city
+          - name: weather_description
+          - name: temperature
+          - name: humidity
+          - name: wind_speed
+          - name: time
+          - name: inserted_at
+          - name: utc_offset
